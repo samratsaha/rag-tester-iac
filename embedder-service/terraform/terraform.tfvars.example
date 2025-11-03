@@ -1,0 +1,10 @@
+project_id = "your-project-id"
+region     = "us-central1"
+zone       = "us-central1-a"
+
+container_image = "gcr.io/YOUR-PROJECT/embedder-service:latest"
+
+# Optional overrides
+# allowed_source_cidr = "10.128.0.0/20"
+# enable_load_balancer = true
+# enable_dns = true
