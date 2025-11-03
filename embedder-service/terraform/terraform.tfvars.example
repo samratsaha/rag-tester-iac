@@ -1,10 +1,15 @@
-project_id = "your-project-id"
+project_id = "rag-tester-471313"
 region     = "us-central1"
 zone       = "us-central1-a"
 
-container_image = "gcr.io/YOUR-PROJECT/embedder-service:latest"
+container_image = "gcr.io/rag-tester-471313/embedder-service:latest"
 
-# Optional overrides
-# allowed_source_cidr = "10.128.0.0/20"
-# enable_load_balancer = true
-# enable_dns = true
+# Cost savings: disable load balancer (use direct instance access)
+enable_load_balancer = false
+
+# Enable private DNS for service discovery
+enable_dns = true
+
+# GitHub repository for Workload Identity (format: owner/repo)
+# Update this with your actual repository name
+github_repository = "YOUR_GITHUB_USERNAME/rag-tester-iac"
